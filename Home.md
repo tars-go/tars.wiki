@@ -23,7 +23,7 @@ $ $GOPATH/src/github.com/tars-go/tars/tools/create_tars_server.sh
 $ $GOPATH/src/github.com/tars-go/tars/tools/create_tars_server.sh DemoGroup DemoProject DemoServant
 
 # 编译并运行例子代码
-$ cd DemoProject/DemoServant/
+$ cd DemoGroup/DemoProject/
 $ make
 
 # 打包 (用于页面部署)

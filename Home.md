@@ -10,20 +10,20 @@
 # 配置GOPATH
 $ export GOPATH=$HOME/go
 $ export PATH=$GOPATH/bin:$PATH
+
 # 获取tars源码 (提供 create_tars_server.sh 和 makefile.tars 模板)
 $ cd $GOPATH/src/
 $ git clone https://github.com/tars-go/tars.git
-...
+
 # 在非GOPATH目录下，创建Demo程序
 $ $GOPATH/src/tars/tools/create_tars_server.sh
 <Usage: sh /go/src/tars/tools/create_tars_server.sh  App  Server  Servant>
 >>>>>>  sh /go/src/tars/tools/create_tars_server.sh  TeleSafe PhonenumSogouServer SogouInfo
 $ $GOPATH/src/tars/tools/create_tars_server.sh DemoGroup DemoProject DemoServant
-...
+
 # 编译并运行例子代码
 $ cd DemoGroup/DemoProject/
 $ make
-...
 # 打包 (用于页面部署)
 $ make tar
 ```
